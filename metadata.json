@@ -1,0 +1,6 @@
+{
+  "name": "PRINTPIX STUDIOS",
+  "description": "Complete Business Management, POS, Accounting & Inventory Software for AKIF'S CREATIVE HUB (Printing, Publishing & Creative Solutions).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
